@@ -26,7 +26,7 @@ npx ah
 
 ## License
 
-Apache-2.0 | © 2026 [Cocode](https://cocode.dk)
+MITNC-1.0 | © 2026 [Cocode](https://cocode.dk)
 
 ## License
 
